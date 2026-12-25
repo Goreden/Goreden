@@ -8,4 +8,4 @@ GORDOPLAY, GORDOSEERR and GORDOFIN are my own look on top of RomM, Seerr and Jel
 
 ### My arcade
 
-<img src="games.png" alt="Candy Kingdom, Block Out!, Forge Defense, Mini Golf Islands, Word Garden and Potion Sort" width="100%">
+<img src="games.png" alt="Candy Kingdom Forever, Block Out!, Forge Defense, Mini Golf Islands, Word Garden and Potion Sort" width="100%">
